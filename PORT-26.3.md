@@ -16,15 +16,6 @@ scale invalidates the target. Closing the renderer frees the cached textures.
 GUI extraction and mesh preparation still run each frame. The older configuration
 screen, per-component settings and Xaero custom hooks are not ported.
 
-`tools/prepare-validation.ps1` copies mods and visual settings into ignored
-`build/validation/run`, mutes master volume, and does not copy the owner's saves.
-`tools/benchmark.ps1 -Mode on|off -Port <port>` prepares a private Benchmark Mod
-data folder, launches through the secondary-monitor harness, then starts the frozen
-benchmark-route scene. `tools/read-results.mjs` prints measured passes and medians.
-Inspect recorded settings: Benchmark Mod may require a conditioning pass even when
-the input settings request none. Shut down and confirm the exact game PID has exited
-before swapping a jar or rebuilding.
-
 `./gradlew validationJar --no-daemon` builds an optional F3 fixture at
 `build/validation/exordium-validation.jar`. Install it only in the disposable run.
 It shows the debug overlay when a world loads. It is excluded from the production

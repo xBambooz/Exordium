@@ -8,7 +8,7 @@ This is an unofficial Minecraft 26.3 Fabric port by xBambooz of
 [Exordium by tr7zw](https://github.com/tr7zw/Exordium). The HUD redraw rate is
 fixed at 30 FPS. There is no config UI and no Xaero hooks. Open screens remain
 uncached. The compatibility notes below describe upstream, not verified 26.3 support.
-See [port details](PORT-26.3.md) and [validation](VALIDATION.md).
+See [port details](PORT-26.3.md).
 
 Build with Java 25: `./gradlew build --no-daemon`. Downloads are available in
 [Releases](https://github.com/xBambooz/Exordium/releases).

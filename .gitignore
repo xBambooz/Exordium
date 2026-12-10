@@ -58,3 +58,10 @@ pmd-rules.xml
 !gradle/wrapper/
 !gradle/wrapper/gradle-wrapper.jar
 !gradle/wrapper/gradle-wrapper.properties
+
+VALIDATION.md
+tools/benchmark.ps1
+tools/prepare-validation.ps1
+tools/read-results.mjs
+AGENTS.md
+CLAUDE.md
